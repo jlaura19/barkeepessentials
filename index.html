@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Barkeep Essentials</title>
+<meta name="claude:search" content="Website and online shop for Barkeep Essentials, a supplier of professional bar equipment and hospitality consultancy. Visitors browse 40 products with photos and codes, filter and search, pick a curated bar package, build a quote request and send it through WhatsApp. Charcoal, warm gold, white and light grey design with cocktail imagery. Also known as a bar tools store, barware shop or ecommerce landing page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600&family=Red+Hat+Text:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--char:#1F2328;--gold:#C5A46D;--white:#FFFFFF;--grey:#F5F5F5;--mute:#5b6169;--line:#dcdddf;--soft:#c3c6ca}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--white);color:var(--char);font:16px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display","Red Hat Text",system-ui,sans-serif;font-weight:500;line-height:1.08;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,48px)}h3{font-size:19px;line-height:1.25;letter-spacing:0}
+p{margin:0;text-wrap:pretty}img{display:block;max-width:100%;height:auto}a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(18px,4vw,40px)}
+.sec{padding-block:clamp(56px,8vw,112px)}
+.dark{background:var(--char);color:var(--white)}.pale{background:var(--grey)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border:1px solid var(--gold);border-radius:3px;background:var(--gold);color:var(--char);font-weight:600;text-decoration:none;text-align:center}
+.btn:hover{background:#d4b683;border-color:#d4b683}
+.btn.line{background:none;border-color:currentColor;color:inherit}.btn.line:hover{background:rgba(255,255,255,.12)}
+.pale .btn.line:hover,dialog .btn.line:hover,.light .btn.line:hover{background:#e9e9ea}
+.btn svg{width:20px;height:20px;flex:none}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:clamp(26px,3.5vw,44px)}
+.head p{max-width:52ch;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3.2 20.8l1.3-4.6A9 9 0 1 1 8 19.6z"/><path fill="currentColor" d="M8.6 7.3c.3-.3.8-.2 1 .1l.8 1.6c.1.3.1.6-.1.8l-.6.7c.7 1.4 1.8 2.5 3.300 3.200l.7-.7c.2-.2.5-.3.8-.1l1.600.8c.3.2.4.6.2.9-.5 1.100-1.500 1.700-2.700 1.400-3.100-.7-5.300-2.900-6-5.900-.2-1.100.2-2.100 1-2.800z"/></symbol><symbol id="bag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M5 8h14l1 13H4zM8.500 10V7a3.500 3.500 0 0 1 7 0v3"/></symbol></svg>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--white);color:var(--char);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;height:68px;gap:28px}
+.logo{margin-right:auto;flex:none}.logo img{height:42px;width:auto}
+.seal{width:min(250px,60vw);margin:26px 0 0 -4px}
+.top nav{display:flex;gap:6px}.top nav a{padding:12px;text-decoration:none;font-weight:500}.top nav a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:7px}
+.ic{display:inline-flex;align-items:center;gap:8px;min-width:44px;height:44px;justify-content:center;background:none;border:0;padding:0 4px;font-weight:500}
+.ic svg{width:23px;height:23px}.ic b{min-width:22px;height:22px;border-radius:11px;background:var(--gold);color:var(--char);font-size:13px;line-height:22px;padding:0 6px}
+#menu{display:none}
+@media(max-width:760px){#menu{display:inline-flex}.top .wrap{gap:10px;height:62px}.top nav{display:none;position:absolute;inset:62px 0 auto;background:var(--white);border-bottom:1px solid var(--line);flex-direction:column;padding:6px 18px 18px;border-top:1px solid var(--line)}.top nav.open{display:flex}.top nav a{padding:14px 4px;font-size:18px}.ic span{display:none}}
+.hero{position:relative;background:var(--char);color:var(--white);overflow:hidden}
+.media{position:absolute;inset:0;overflow:hidden}.media video{position:absolute;inset:0;opacity:0;transition:opacity .6s}.media video.on{opacity:1}
+.pause{position:absolute;right:max(18px,calc((100vw - 1240px)/2 + 40px));bottom:18px;z-index:3;width:44px;height:44px;border:1px solid rgba(255,255,255,.5);border-radius:50%;background:rgba(31,35,40,.55);color:var(--white);display:grid;place-items:center;padding:0}.pause svg{width:20px;height:20px}
+.hero picture{position:absolute;inset:0}.hero img,.hero video{width:100%;height:100%;object-fit:cover;object-position:100% 60%}
+.hero .wrap{position:relative;z-index:2;min-height:min(720px,calc(100svh - 68px));display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px;padding-block:56px}
+.media::after{content:'';position:absolute;z-index:1;inset:0 58% 0 0;background:linear-gradient(90deg,rgba(31,35,40,.86) 45%,rgba(31,35,40,0))}
+.hero h1{font-size:clamp(38px,4.1vw,60px);max-width:min(400px,34vw)}
+.hero p{max-width:min(390px,33vw);font-size:18px;color:#e4e5e7}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:900px){.media{position:relative}.pause{bottom:auto;top:calc(min(100vw,62vh) - 58px);right:14px}.hero picture{position:static;display:block}.media::after{display:none}.hero video{height:100%!important}.hero img,.hero video{aspect-ratio:1/1;max-height:62vh;height:auto;object-position:50% 80%}.hero .wrap{min-height:0;padding-block:26px 40px;gap:18px}.hero h1,.hero p{max-width:34em}.hero p{font-size:17px}.hero .acts{width:100%}.hero .btn{flex:1}}
+.media picture,.media video{animation:push 9s cubic-bezier(.16,.7,.3,1) both;transform-origin:70% 60%}@keyframes push{from{transform:scale(1.09)}}
+.hero h1,.hero p,.hero .acts{animation:up .9s cubic-bezier(.2,.7,.2,1) backwards}.hero p{animation-delay:.14s}.hero .acts{animation-delay:.28s}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+.glow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.glow{z-index:1}.glow i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,rgba(255,214,160,.85),rgba(235,160,85,.45) 55%,rgba(235,160,85,0) 72%);opacity:0;animation:glow var(--t) ease-in-out var(--d) infinite}
+@keyframes glow{0%,100%{opacity:0;transform:translate(0,14px) scale(.8)}50%{opacity:.8;transform:translate(8px,-14px) scale(1.1)}}
+@media(max-width:900px){.glow{inset:0 0 auto;height:min(100vw,62vh)}}
+.bump{animation:bump .6s}@keyframes bump{20%{transform:rotate(-14deg) scale(1.15)}45%{transform:rotate(12deg) scale(1.15)}70%{transform:rotate(-7deg)}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#home"><img src="img/wordmark.webp" width="690" height="158" alt="Barkeep Essentials"></a>
+  <nav id="nav" aria-label="Main"><a href="#shop">Shop</a><a href="#packages">Packages</a><a href="#consultancy">Consultancy</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <button class="ic" id="bagBtn" aria-label="Open your quote request"><svg><use href="#bag"/></svg><span>Quote</span><b id="count">0</b></button>
+  <button class="ic" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.8" d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+</div></header>
+<main>
+<section class="hero" id="home">
+  <div class="media" id="media"><picture><source media="(max-width:900px)" srcset="img/herom.webp"><img src="img/hero.webp" width="2200" height="1238" alt="Old fashioned, coupe cocktail, gold shaker, mixing glass and jigger on a dark bar counter" fetchpriority="high"></picture></div>
+  <div class="glow" id="glow" aria-hidden="true"></div>
+  <button class="pause" id="pause" hidden aria-label="Pause video"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"/></svg></button>
+  <div class="wrap">
+    <h1>Quality bar equipment at the right price</h1>
+    <p>Glassware, cocktail tools, bar accessories and chillers for home bars, hospitality teams and events, with consultancy to help you run a better bar.</p>
+    <div class="acts"><a class="btn" href="#shop">Shop now</a><a class="btn line" href="#contact" data-topic="Quote for equipment">Get a quote</a></div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:5fr 7fr;gap:28px clamp(32px,6vw,96px)}
+.about>div>p{font-size:clamp(18px,1.7vw,21px);line-height:1.55;max-width:60ch}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px}
+.ways a{border-top:2px solid var(--gold);padding-top:16px;text-decoration:none}.ways a:hover h3{text-decoration:underline;text-underline-offset:4px}.ways p{color:var(--mute);margin-top:6px}
+.cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:clamp(48px,6vw,80px)}
+.cats button{position:relative;border:1px solid var(--line);padding:0;background:var(--char);color:var(--white);text-align:left;overflow:hidden;border-radius:3px}
+.cats button{display:flex;flex-direction:column}.cats span{flex:1}.cats img{width:100%;aspect-ratio:1;object-fit:cover;background:#fff;transition:transform .5s}.cats button:hover img{transform:scale(1.035)}
+.cats span{display:block;padding:16px 18px 18px;font:500 20px/1.25 "Red Hat Display",system-ui,sans-serif}.cats small{display:block;font:400 15px/1.45 "Red Hat Text",system-ui,sans-serif;color:var(--soft);margin-top:4px}
+@media(max-width:900px){.about{grid-template-columns:1fr}.cats{grid-template-columns:repeat(6,minmax(0,1fr))}.cats button{grid-column:span 2}.cats button:nth-child(-n+2){grid-column:span 3}}
+@media(max-width:600px){.ways{grid-template-columns:1fr;gap:20px}.cats{gap:10px}.cats button,.cats button:nth-child(-n+2){grid-column:span 3}.cats button:last-child{grid-column:1/-1;flex-direction:row}.cats button:last-child img{width:50%}.cats button:last-child span{align-content:center}.cats span{padding:12px;font-size:17px}.cats small{font-size:14px}}
+</style>
+<section class="sec" id="about"><div class="wrap">
+  <div class="about">
+    <div><h2>Everything behind a well-run bar</h2><img class="seal" src="img/seal.webp" width="732" height="732" alt="Barkeep Essentials logo: gold jigger and cocktail shaker in a round frame"></div>
+    <div>
+      <p>Barkeep Essentials supplies professional-grade bar equipment without the premium mark-up, and hospitality solutions for the people who use it. Buy a single jigger, take a ready-made package, or bring us in to plan the whole bar.</p>
+      <div class="ways">
+        <a href="#shop"><h3>Shop equipment</h3><p>Pick from 40 products and send your list in a few taps.</p></a>
+        <a href="#packages"><h3>Choose a package</h3><p>Suggested sets for home bars, venues and events.</p></a>
+        <a href="#consultancy"><h3>Work with us</h3><p>Bar layout, menus, training and stock control.</p></a>
+      </div>
+    </div>
+  </div>
+  <div class="cats" id="cats" aria-label="Product categories"></div>
+</div></section>
+
+<style>
+.feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 18px}
+.feat .item:first-child{grid-column:span 2;grid-row:span 2}
+.feat .item:first-child .pic{flex:1}.feat .item:first-child .pic img{height:100%;aspect-ratio:auto;min-height:100%;object-fit:contain}
+.feat .item:first-child h3{font-size:26px}
+.item{display:flex;flex-direction:column}
+.pic{position:relative;border:1px solid var(--line);padding:0;background:#fff;border-radius:3px;overflow:hidden;display:block;width:100%}
+.pic img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .5s}.pic:hover img{transform:scale(1.03)}
+.item h3{margin-top:14px}.item p{color:var(--mute);font-size:15px;line-height:1.45;margin-top:4px}
+.buy{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:12px}
+.buy strong{font-weight:500;font-size:15px;color:var(--mute);white-space:nowrap}
+.add{min-height:44px;padding:0 16px;border:1px solid var(--char);border-radius:3px;background:none;font-weight:600;font-size:15px}.add:hover{background:var(--char);color:var(--white)}
+.add.done{background:var(--gold);border-color:var(--gold);color:var(--char)}
+@media(max-width:900px){.feat{grid-template-columns:1fr 1fr}.feat .item:first-child .pic img{height:auto;aspect-ratio:1.1}}
+@media(max-width:600px){.feat,.grid{gap:26px 12px!important}.item p{font-size:14px}.item h3{font-size:17px}.buy .add{width:100%}}
+</style>
+<section class="sec pale"><div class="wrap">
+  <div class="head"><h2>Featured products</h2><p>A few favourites from the collection, for opening a venue or upgrading a home bar.</p></div>
+  <div class="feat" id="feat"></div>
+</div></section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:30px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 520px}
+.chips button{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:none;font-weight:500}.chips button[aria-pressed=true]{background:var(--char);color:var(--white);border-color:var(--char)}
+.fld{min-height:48px;width:100%;border:1px solid #8b9097;border-radius:3px;background:var(--white);padding:10px 14px}
+.tools .fld{width:auto;flex:1 1 170px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 18px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.none{grid-column:1/-1;padding:40px 0}.fine{font-size:14px;color:var(--mute);margin-top:36px}
+</style>
+<section class="sec light" id="shop"><div class="wrap">
+  <div class="head"><h2>Shop the catalogue</h2><p>Add what you need to your quote request and send it on WhatsApp. We confirm availability and reply with prices.</p></div>
+  <div class="tools"><div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <input class="fld" id="find" type="search" placeholder="Search by name or code" aria-label="Search by name or code"></div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+  <p class="fine">For chillers, ask us to confirm the model, capacity, dimensions, power and warranty before you order.</p>
+</div></section>
+
+<style>
+.pk{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.pk article{grid-column:span 2;background:var(--white);border-radius:3px;padding:clamp(18px,2.4vw,28px);display:flex;flex-direction:column;gap:8px}.pk article:nth-child(n+4){grid-column:span 3}
+.pk .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:10px;max-width:420px}
+.pk h3{font-size:23px}.pk p{color:var(--mute)}.pk ul{margin:4px 0 16px;padding:0;list-style:none;font-size:15px;columns:2;column-gap:18px}.pk li{padding:4px 0;break-inside:avoid}
+.pk .add{margin-top:auto;min-height:48px}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:clamp(44px,6vw,72px)}.how>div{border-top:2px solid var(--gold);padding-top:16px}.how p{color:var(--mute);margin-top:6px}
+@media(max-width:960px){.pk article,.pk article:nth-child(n+4){grid-column:span 3}.pk article:last-child{grid-column:1/-1}}
+@media(max-width:640px){.pk article,.pk article:nth-child(n+4){grid-column:1/-1}.how{grid-template-columns:1fr;gap:20px}}
+</style>
+<section class="sec pale" id="packages"><div class="wrap">
+  <div class="head"><h2>Curated packages</h2><p>Suggested combinations from the catalogue. Add one to your request, then change items and quantities to suit.</p></div>
+  <div class="pk" id="pk"></div>
+  <div class="how">
+    <div><h3>Pick your items</h3><p>Add products or a package to your quote request and set the quantities.</p></div>
+    <div><h3>Send your request</h3><p>Give your name, delivery area and preferred date, then send it on WhatsApp.</p></div>
+    <div><h3>Confirm your order</h3><p>We confirm availability, send a quote and agree on collection or delivery. Standard delivery is 24 hours within Nairobi and 48 hours outside Nairobi.</p></div>
+  </div>
+</div></section>
+
+<style>
+.cons{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.cons>img{width:100%;height:100%;min-height:420px;object-fit:cover}
+.cons>div{padding:clamp(48px,7vw,104px) max(clamp(18px,4vw,40px),calc((100vw - 1240px)/2 + 40px)) clamp(48px,7vw,104px) clamp(18px,5vw,80px)}
+.cons p{color:var(--soft);max-width:54ch}.cons h2+p{margin-top:18px;font-size:18px}
+.cons dl{margin:34px 0}.cons dl div{border-top:1px solid #434950;padding:16px 0}.cons dt{font:500 19px/1.3 "Red Hat Display",system-ui,sans-serif;color:var(--gold)}.cons dd{margin:4px 0 0;color:#e1e3e5}
+@media(max-width:860px){.cons{grid-template-columns:1fr}.cons>img{min-height:0;aspect-ratio:4/3}}
+</style>
+<section class="dark cons" id="consultancy">
+  <img src="img/consult.webp" width="2000" height="1500" loading="lazy" alt="Warmly lit back bar with bottles and stemmed glasses on wooden shelves">
+  <div>
+    <h2>Consultancy for bars, hotels and restaurants</h2>
+    <p>Good equipment is only part of the job. We help owners and managers plan, open and improve bars that are quick to work in and profitable to run.</p>
+    <dl>
+      <div><dt>Bar design and layout</dt><dd>Station planning, equipment lists and workflow for new or existing bars.</dd></div>
+      <div><dt>Cocktail and drinks menus</dt><dd>Recipes, costings and presentation matched to your guests and price point.</dd></div>
+      <div><dt>Staff training</dt><dd>Technique, speed, service standards and product knowledge.</dd></div>
+      <div><dt>Stock and cost control</dt><dd>Pour measures, par levels and simple stock-taking routines.</dd></div>
+      <div><dt>Events and pop-up bars</dt><dd>Equipment planning and set-up advice for one-off service.</dd></div>
+    </dl>
+    <div class="acts"><a class="btn" href="#contact" data-topic="Consultancy">Discuss your project</a><a class="btn line wa" target="_blank" rel="noopener" data-msg="Hello Barkeep Essentials, I would like to talk about consultancy for my bar."><svg aria-hidden="true"><use href="#wa"/></svg>Ask on WhatsApp</a></div>
+  </div>
+</section>
+
+<style>
+.con{display:grid;grid-template-columns:5fr 7fr;gap:40px clamp(32px,6vw,96px)}
+.con h2+p{margin:18px 0 26px;color:var(--mute);max-width:46ch}
+.con ul{list-style:none;padding:0;margin:34px 0 0}.con li{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:110px 1fr;gap:12px}.con li span{color:var(--mute)}.con li a{overflow-wrap:anywhere;font-weight:500;text-underline-offset:3px}
+form,.sent{background:var(--white);padding:clamp(20px,3.5vw,40px);border-radius:3px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}form label{font-weight:500;font-size:15px}form .fld{margin-top:6px;font-weight:400;font-size:16px}form .w{grid-column:1/-1}
+textarea.fld{min-height:130px;resize:vertical}.err{color:#a3261d;font-size:14px;font-weight:500}.err:empty{display:none}
+.sent pre{white-space:pre-wrap;font:inherit;background:var(--grey);padding:18px;margin:18px 0;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:860px){.con{grid-template-columns:1fr}}@media(max-width:520px){form{grid-template-columns:1fr}}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px 48px;padding-block:44px 96px}
+footer .wrap{align-items:center}.fb{display:flex;align-items:center;gap:24px}.fb a{flex:none}.fb img{width:132px}footer p{color:var(--soft);max-width:34ch}footer nav{display:flex;flex-wrap:wrap;gap:4px 22px}footer nav a{padding:10px 0;text-decoration:none}footer nav a:hover{color:var(--gold)}
+.float{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:18px;z-index:15;width:58px;height:58px;border-radius:50%;background:var(--gold);color:var(--char);display:grid;place-items:center;box-shadow:0 3px 14px rgba(31,35,40,.35)}.float.off{visibility:hidden}.float svg{width:31px;height:31px}
+</style>
+<section class="sec pale" id="contact"><div class="wrap con">
+  <div>
+    <h2>Make every serve worth remembering</h2>
+    <p>Send an order or commercial enquiry, or check on a product. WhatsApp is the quickest way to reach us.</p>
+    <a class="btn wa" target="_blank" rel="noopener" data-msg="Hello Barkeep Essentials, I have a question."><svg aria-hidden="true"><use href="#wa"/></svg>Chat on WhatsApp</a>
+    <ul id="info"></ul>
+  </div>
+  <div>
+    <form id="form" novalidate>
+      <label>Your name<input class="fld" id="qName" autocomplete="name"></label>
+      <label>Business or venue (optional)<input class="fld" id="qVenue" autocomplete="organization"></label>
+      <label class="w">What do you need?<select class="fld" id="qTopic"><option>Quote for equipment</option><option>Consultancy</option><option>Product question</option><option>Something else</option></select></label>
+      <label class="w">Details<textarea class="fld" id="qText" placeholder="Product codes, quantities, delivery area, dates or anything else we should know"></textarea></label>
+      <p class="err w" id="err" role="alert"></p>
+      <button class="btn w">Prepare my enquiry</button>
+    </form>
+    <div class="sent" id="sent" hidden tabindex="-1"><h3>Your enquiry is ready to send</h3><pre id="preview"></pre><div class="acts"><a class="btn" id="sendWa" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Send on WhatsApp</a><a class="btn line" id="sendMail" target="_blank" rel="noopener">Send by email</a><button class="btn line" id="copy">Copy message</button><button class="btn line" id="edit">Edit</button></div></div>
+  </div>
+</div></section>
+</main>
+<footer class="dark"><div class="wrap"><div class="fb"><a href="#home"><img src="img/seal.webp" width="732" height="732" alt="Barkeep Essentials, back to top"></a><p>Experience worth remembering. Quality bar equipment, at the right price, and hospitality solutions.</p></div><nav aria-label="Footer"><a href="#shop">Shop</a><a href="#packages">Packages</a><a href="#consultancy">Consultancy</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></footer>
+<a class="float wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-msg="Hello Barkeep Essentials, I have a question."><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<style>
+dialog{border:0;padding:0;color:var(--char);background:var(--white)}dialog::backdrop{background:rgba(20,23,27,.62)}
+.x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:50%;background:var(--white);font-size:24px;line-height:1;z-index:2}
+#prod{width:min(980px,calc(100vw - 28px));max-height:calc(100dvh - 28px);border-radius:4px;overflow:auto}
+#prodIn{display:grid;grid-template-columns:1fr 1fr}#prodIn>img{width:100%;height:100%;object-fit:contain;min-height:100%;border-right:1px solid var(--line)}
+#prodIn>div{padding:clamp(22px,4vw,44px);display:flex;flex-direction:column;gap:16px}#prodIn h2{font-size:clamp(25px,3vw,34px);padding-right:36px}
+.price{color:var(--mute)}.spec{margin:0;border-bottom:1px solid var(--line)}.spec div{display:grid;grid-template-columns:100px 1fr;gap:12px;border-top:1px solid var(--line);padding:9px 0;font-size:15px}.spec dt{color:var(--mute)}.spec dd{margin:0}
+@media(max-width:700px){#prodIn{grid-template-columns:1fr}#prodIn>img{aspect-ratio:1.15;min-height:0;border:0}}
+#bagDlg{margin:0 0 0 auto;height:100dvh;max-height:none;width:min(440px,100vw);max-width:none}
+#bagDlg[open]{display:flex;flex-direction:column}#bagDlg h2{font-size:26px;padding:22px 22px 16px}
+#lines{flex:1;overflow-y:auto;padding:0 22px;min-height:130px}.ln{display:grid;grid-template-columns:76px 1fr;gap:14px;border-top:1px solid var(--line);padding:14px 0}.ln img{border-radius:3px}
+.ln h3{font-size:16px}.ln p{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:3px}.qty button{width:44px;height:44px;border:0;background:none;font-size:20px}.qty input{width:52px;height:44px;border:0;border-inline:1px solid var(--line);text-align:center;font-weight:600;background:none;appearance:textfield;-moz-appearance:textfield}.qty input::-webkit-inner-spin-button{display:none}.rm{border:0;background:none;min-height:44px;text-decoration:underline;text-underline-offset:3px;font-size:15px}
+.sum{border-top:1px solid var(--line);padding:18px 22px 24px;display:grid;gap:12px}.sum label{font-size:15px;font-weight:500}.sum .fld{margin-top:4px;padding-block:8px;min-height:44px;font-weight:400}#bagDlg .err:empty{display:none}.sum small{font-size:14px;color:var(--mute)}
+</style>
+<dialog id="prod" aria-label="Product details"><button class="x" data-close aria-label="Close">×</button><div id="prodIn"></div></dialog>
+<dialog id="bagDlg" aria-label="Your quote request"><button class="x" data-close aria-label="Close">×</button><h2>Your quote request</h2><div id="lines"></div><div class="sum" id="sum"><label>Name or business<input class="fld" id="rName" autocomplete="name"></label><label>Delivery area<input class="fld" id="rArea" placeholder="Area and building name"></label><label>Preferred date (optional)<input class="fld" id="rDate" type="date"></label><p class="err" id="rErr" role="alert"></p><a class="btn" target="_blank" rel="noopener" id="orderWa"><svg aria-hidden="true"><use href="#wa"/></svg>Send request on WhatsApp</a><small>We confirm availability and reply with a quote.</small></div><div class="sum" id="empty"><button class="btn" data-close id="browse">Browse products</button></div></dialog>
+
+<script>
+{
+/* ---- Contact details ---- */
+const SHOP={
+  whatsapp:'254714106964',   // country code first, digits only
+  phone:'+254 714 106 964',
+  email:'baressentials66@gmail.com',
+  instagram:'Barkeep_essentials254'
+};
+/* name, product code whose photo is used, short line */
+const CATS=[
+  ['Glassware','g3','Whisky, cocktail, wine and shot glasses'],
+  ['Mixology','c2','Cocktail kits, mixing glasses and tools'],
+  ['Bar service','c24','Ice, organisers, trays and portable bars'],
+  ['Events','c13','Aprons, belts and glow lights'],
+  ['Refrigeration','c15','Undercounter and display chillers']
+];
+/* code, name, category, short line */
+const ITEMS=[
+  ['G1','Highball Glass','Glassware','A tall, straight-sided glass for long drinks and sparkling beverages.'],
+  ['G2','Standard Whisky Glass','Glassware','A straight-sided tumbler with a thick base and room for ice.'],
+  ['G3','Crystal Whisky Glass','Glassware','A short tumbler with vertical cuts and a decorative diamond band.'],
+  ['G4','Standard Cognac Glass','Glassware','A rounded bowl on a short stem, designed for swirling and appreciating aromas.'],
+  ['G5','Crystal Balloon Glass','Glassware','A wide, rounded bowl with a cut pattern and a decorative stem.'],
+  ['G6','Martini Glass','Glassware','A classic V-shaped bowl on a tall stem for chilled cocktails served without ice.'],
+  ['G7','Coupette Glass','Glassware','A shallow, rounded bowl with a decorative stem and foot.'],
+  ['G8','Standard Shot Glass','Glassware','A compact, straight-sided glass with a thick base for small pours.'],
+  ['G9','Vintage Stem Shot Glass','Glassware','A small, stemmed glass with raised floral and starburst detailing.'],
+  ['G10','Margarita Glass','Glassware','A wide rim and stepped bowl offer space for a salt or sugar garnish.'],
+  ['G11','Spinning Glass','Glassware','A diamond-patterned tumbler with a rounded pivot base.'],
+  ['G12','Red Wine Glass','Glassware','A generous, angled bowl with a tapered rim and a long stem.'],
+  ['G13','White Wine Glass','Glassware','A slender, stemmed glass with a narrower bowl for chilled wine.'],
+  ['G14','Wine Carafe','Glassware','A clear, handled carafe with a curved neck, angled lip and wide base.'],
+  ['G15','Flute Glass','Glassware','A tall, narrow bowl with an angular base and a long stem for sparkling beverages.'],
+  ['C1','Silver Cocktail Kit','Mixology','Matching silver-finish mixing tools displayed on a wooden stand.'],
+  ['C2','Fancy Cocktail Kit','Mixology','Copper-tone mixing tools displayed on a wooden stand.'],
+  ['C3','Mixing Glass','Mixology','A patterned mixing vessel with a pouring spout for stirred drinks.'],
+  ['C4','Bottle Pourers','Mixology','Spouts that fit into bottle necks for a controlled, steady pour.'],
+  ['C5','Bar Spoons','Mixology','Long spoons with twisted handles for stirring drinks in deep vessels.'],
+  ['C6','Jiggers','Mixology','Double-ended measures for consistent portions.'],
+  ['C8','Muddlers','Mixology','Textured heads press fruit, herbs and other ingredients.'],
+  ['C7','Ice Tongs','Bar service','Grip and transfer ice cubes or garnishes with precision.'],
+  ['C9','Ice Bucket','Bar service','A clear, wide bucket with a curved rim and side grips for chilled service.'],
+  ['C14','Ice Mould','Bar service','A multi-cavity mould for making faceted ice shapes.'],
+  ['C23','Crystal Ice Moulds','Bar service','A blue mould with a lid for making decorative, faceted ice cubes.'],
+  ['C18','Manual Ice Crusher','Bar service','A hand-crank ice crusher with a clear collection bin for crushed ice.'],
+  ['CBO12','Bottle Stoppers','Bar service','Decorative, reusable stoppers for resealing opened bottles.'],
+  ['C17','Black Drip Mat','Bar service','A textured black bar mat with a raised edge to catch drips and provide a stable surface for glassware.'],
+  ['C19','Bar Caddy','Bar service','A black countertop organiser with separate sections for napkins, straws and stirrers.'],
+  ['C20','Garnish Tray','Bar service','A lidded black tray with separate white compartments for organising prepared garnishes.'],
+  ['C21','Clear Shot Glass Tray','Bar service','A clear, rectangular carrier with six glass openings and side handles for group service.'],
+  ['C22','Black Shot Glass Tray','Bar service','A black serving holder with individual openings to keep shot glasses upright.'],
+  ['C24','Portable Bar Kit','Bar service','A brown, roll-up carry case with dedicated storage for mixing and serving tools.'],
+  ['C25','Cocktail Tower','Bar service','A tall countertop beverage dispenser with a clear chamber, a tap and a raised black base.'],
+  ['C13','Bar Apron','Events','A black bib apron with contrast stitching, a chest pocket and a divided front pocket.'],
+  ['CBK11','Cowgirl Belt','Events','A Western-style service belt with two holster-style pouches.'],
+  ['C10','Glow Lights','Events','Decorative light sticks that add colour to event and service displays.'],
+  ['C15','Undercounter Chiller','Refrigeration','A low-profile chiller with glass-front storage for undercounter use.'],
+  ['C16','Single-Door Display Chiller','Refrigeration','An upright, glass-door display unit with wire shelves.']
+].map(([id,name,cat,line])=>({id,name,cat,line,img:'img/'+id.toLowerCase()+'.webp', small:'img/'+id.toLowerCase()+'-s.webp'}));
+const FEATURED=['C2','G11','C3','G14','C24'];
+/* name, description, product codes, three codes to picture */
+const PACKS=[
+  ['Home Bar Starter','A coordinated starting point for entertaining at home.','C1 G2 G1 C14 CBO12','C1 G2 C14'],
+  ['Professional Bartender','Practical tools for mixing, measuring and preparing serves.','C3 C6 C5 C8 C4 C7 C13','C3 C6 C13'],
+  ['Wine Experience','A selection for wine and sparkling table service.','G12 G13 G14 G15 C9 CBO12','G12 G14 G15'],
+  ['Commercial Bar Setup','A starting selection for hospitality workstations.','C15 C16 C17 C19 C20 C1 G1 G2','C15 C16 C19'],
+  ['Events and Mobile Bar','A suggested collection for event and portable beverage service.','C24 G6 G8 C21 C10 CBK11 C25','C24 C25 CBK11']
+].map(([name,line,codes,pics])=>({name,line,codes:codes.split(' '),pics:pics.split(' ')}));
+
+const $=id=>document.getElementById(id), by=id=>ITEMS.find(p=>p.id===id);
+const wa=t=>'https://wa.me/'+SHOP.whatsapp+'?text='+encodeURIComponent(t);
+let bag={}; try{bag=JSON.parse(localStorage.getItem('be-bag'))||{}}catch{}
+for(const k in bag) if(!by(k)||!(bag[k]>0)) delete bag[k];   // drops items from older versions of the shop
+let cat='All';
+
+const set=(i,sizes)=>`src="img/${i}.webp" srcset="img/${i}-s.webp 480w, img/${i}.webp 1000w" sizes="${sizes}" width="1000" height="1000" loading="lazy"`;
+const card=p=>`<article class="item"><button class="pic" data-view="${p.id}" aria-label="View ${p.name}"><img ${set(p.id.toLowerCase(),"(max-width:700px) 46vw, 300px")} alt="${p.name}"></button><h3>${p.name}</h3><p>${p.line}</p><div class="buy"><strong>Code ${p.id}</strong><button class="add" data-add="${p.id}" aria-label="Add ${p.name} to quote">Add to quote</button></div></article>`;
+$('cats').innerHTML=CATS.map(([n,i,s])=>`<button data-cat="${n}"><img ${set(i,"(max-width:900px) 46vw, 240px")} alt=""><span>${n}<small>${s}</small></span></button>`).join('');
+$('feat').innerHTML=FEATURED.map(i=>card(by(i))).join('');
+$('feat').querySelector('img').sizes='(max-width:900px) 92vw, 600px';
+$('pk').innerHTML=PACKS.map((p,i)=>`<article><div class="row">${p.pics.map(c=>`<img src="${by(c).small}" width="480" height="480" loading="lazy" alt="">`).join('')}</div><h3>${p.name}</h3><p>${p.line}</p><ul>${p.codes.map(c=>`<li>${by(c).name}</li>`).join('')}</ul><button class="add" data-pack="${i}">Add package to quote</button></article>`).join('');
+$('info').innerHTML=[['WhatsApp','https://wa.me/'+SHOP.whatsapp,SHOP.phone],['Email','mailto:'+SHOP.email,SHOP.email],['Instagram','https://www.instagram.com/'+SHOP.instagram.toLowerCase()+'/','@'+SHOP.instagram]].map(([k,u,v])=>`<li><span>${k}</span><a href="${u}" target="_blank" rel="noopener">${v}</a></li>`).join('')+'<li><span>Delivery</span><b style="font-weight:500">24 hours within Nairobi, 48 hours outside Nairobi</b></li>';
+document.querySelectorAll('.wa').forEach(a=>a.href=wa(a.dataset.msg));
+
+function list(){
+  $('chips').innerHTML=['All',...CATS.map(c=>c[0])].map(c=>`<button data-chip="${c}" aria-pressed="${c===cat}">${c}</button>`).join('');
+  const q=$('find').value.trim().toLowerCase();
+  const r=ITEMS.filter(p=>(cat==='All'||p.cat===cat)&&(p.id+' '+p.name+' '+p.line+' '+p.cat).toLowerCase().includes(q));
+  $('grid').innerHTML=r.map(card).join('')||'<div class="none"><h3>No products match that search</h3><p>Try another word, or ask us and we will check if we can source it.</p><p style="margin-top:16px"><button class="add" id="clear">Show all products</button></p></div>';
+}
+function orderText(){
+  const d=$('rDate').value, day=d?new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'Flexible';
+  return `Hello Barkeep Essentials, I would like a quote.\n\nName or business: ${$('rName').value.trim()}\nProduct codes & quantities:\n${Object.entries(bag).map(([i,n])=>`${i} × ${n} (${by(i).name})`).join('\n')}\nDelivery area: ${$('rArea').value.trim()}\nPreferred date: ${day}`;
+}
+const link=()=>{$('orderWa').href=wa(orderText())};
+function save(){
+  try{localStorage.setItem('be-bag',JSON.stringify(bag))}catch{}
+  $('count').textContent=Object.values(bag).reduce((a,b)=>a+b,0); link();
+}
+function draw(){
+  save(); const e=Object.entries(bag); $('rErr').textContent='';
+  $('lines').innerHTML=e.map(([i,n])=>{const p=by(i);return `<div class="ln"><img src="${p.small}" width="76" height="76" alt=""><div><h3>${p.name}</h3><p><span class="qty"><button data-q="${i}" data-d="-1" aria-label="One fewer ${p.name}">−</button><input type="number" inputmode="numeric" min="1" max="9999" value="${n}" data-n="${i}" aria-label="Quantity of ${p.name}"><button data-q="${i}" data-d="1" aria-label="One more ${p.name}">+</button></span><button class="rm" data-rm="${i}" aria-label="Remove ${p.name}">Remove</button></p></div></div>`}).join('')||'<p>Nothing here yet. Add products or a package and they will be listed here.</p>';
+  $('sum').hidden=!e.length; $('empty').hidden=!!e.length;
+}
+function view(id){
+  const p=by(id);
+  $('prodIn').innerHTML=`<img src="${p.img}" width="1000" height="1000" alt="${p.name}"><div><h2>${p.name}</h2><div class="price">Code ${p.id}, ${p.cat}</div><p>${p.line}</p>${p.cat==='Refrigeration'?'<p>Ask us to confirm the model, capacity, dimensions, power and warranty before you order.</p>':''}<button class="btn" data-add="${id}">Add to quote</button><a class="btn line" target="_blank" rel="noopener" id="askWa"><svg aria-hidden="true"><use href="#wa"/></svg>Ask about this product</a></div>`;
+  $('askWa').href=wa(`Hello Barkeep Essentials, I have a question about the ${p.name} (code ${p.id}).`);
+  $('prod').showModal(); $('prod').scrollTop=0;
+}
+const go=id=>$(id).scrollIntoView();
+const nav=o=>{$('nav').classList.toggle('open',o);$('menu').setAttribute('aria-expanded',o)};
+function editForm(){ $('form').hidden=false; $('sent').hidden=true }
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button,a');
+  if(e.target.tagName==='DIALOG') return e.target.close();
+  if(!t) return; const d=t.dataset;
+  if(t.closest('#nav')) nav(false);
+  if(d.view) view(d.view);
+  if(d.add){ bag[d.add]=(bag[d.add]||0)+1; draw(); toBag(t); t.classList.add('done'); t.textContent='Added'; clearTimeout(t._t); t._t=setTimeout(()=>{t.classList.remove('done');t.textContent='Add to quote'},1400) }
+  if(d.pack){ PACKS[d.pack].codes.forEach(c=>bag[c]=(bag[c]||0)+1); draw(); $('bagDlg').showModal() }
+  if(d.rm){ delete bag[d.rm]; draw(); $('bagDlg').querySelector('.x').focus() }
+  if(d.q){ bag[d.q]+=+d.d; if(bag[d.q]<1) delete bag[d.q]; draw(); (document.querySelector(`[data-q="${d.q}"][data-d="${d.d}"]`)||$('bagDlg').querySelector('.x')).focus() }
+  if(d.cat){ cat=d.cat; $('find').value=''; list(); go('shop') }
+  if(d.chip){ cat=d.chip; list(); document.querySelector(`[data-chip="${cat}"]`).focus({preventScroll:true}) }
+  if(d.topic){ $('qTopic').value=d.topic; editForm() }
+  if('close' in d) t.closest('dialog').close();
+  if(t.id==='browse') go('shop');
+  if(t.id==='clear'){ cat='All'; $('find').value=''; list() }
+  if(t.id==='orderWa'){ const m=!$('rName').value.trim()?'rName':!$('rArea').value.trim()?'rArea':''; $('rErr').textContent=m==='rName'?'Add your name or business so we know who the quote is for.':m?'Add your delivery area so we can include delivery.':''; if(m){ e.preventDefault(); $(m).focus() } else link() }
+  if(t.id==='bagBtn') $('bagDlg').showModal();
+  if(t.id==='menu') nav(!$('nav').classList.contains('open'));
+  if(t.id==='edit'){ editForm(); $('qText').focus() }
+  if(t.id==='copy') navigator.clipboard.writeText($('preview').textContent).then(()=>t.textContent='Copied',()=>t.textContent='Select the text to copy').then(()=>setTimeout(()=>t.textContent='Copy message',2000));
+});
+$('find').addEventListener('input',list);
+$('lines').addEventListener('change',e=>{const i=e.target.dataset.n; if(!i) return; bag[i]=Math.min(9999,Math.max(1,Math.round(+e.target.value)||1)); e.target.value=bag[i]; save()});
+['rName','rArea','rDate'].forEach(i=>$(i).addEventListener('input',link));
+$('form').addEventListener('submit',e=>{
+  e.preventDefault(); const n=$('qName').value.trim(), v=$('qVenue').value.trim(), x=$('qText').value.trim();
+  const miss=!n?'qName':!x?'qText':''; $('err').textContent=!n?'Add your name so we know who to reply to.':!x?'Add a few details about what you need.':'';
+  if(miss) return $(miss).focus();
+  const m=`Hello Barkeep Essentials, this is ${n}${v?' from '+v:''}.\n\n${$('qTopic').value}:\n${x}`;
+  $('preview').textContent=m; $('sendWa').href=wa(m); $('sendMail').href='mailto:'+SHOP.email+'?subject='+encodeURIComponent($('qTopic').value)+'&body='+encodeURIComponent(m); $('form').hidden=true; $('sent').hidden=false; $('sent').focus();
+});
+/* ---- Animation ---- */
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* x%, y%, size, seconds per pulse, start offset */
+if(!calm) $('glow').innerHTML=[[4,12,26,7,0],[12,26,16,9,-3],[19,8,20,8,-5],[27,17,30,10,-1],[35,7,14,7,-4],[41,22,22,9,-6],[60,9,18,8,-2],[75,6,24,10,-7],[88,14,16,7,-3],[95,8,28,9,-5]].map(([x,y,s,t,d])=>`<i style="left:${x}%;top:${y}%;--s:${s}px;--t:${t}s;--d:${d}s"></i>`).join('');
+/* Content is always visible; it eases in the first time it scrolls into view */
+const rise=new IntersectionObserver(es=>{let k=0;es.forEach(e=>{if(!e.isIntersecting)return;rise.unobserve(e.target);e.target.animate([{opacity:0,translate:'0 34px'},{opacity:1,translate:'0 0'}],{duration:750,delay:90*k++,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})})},{threshold:.02});
+if(!calm) requestAnimationFrame(()=>document.querySelectorAll('.about h2,.seal,.about>div>p,.ways a,.cats button,.pk article,.how>div,.head,.item,.cons dl div,.con>div').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight) rise.observe(e)}));
+function toBag(btn){
+  const bagIcon=$('bagBtn'), bump=()=>{bagIcon.classList.remove('bump');void bagIcon.offsetWidth;bagIcon.classList.add('bump')};
+  const img=btn.closest('.item')?.querySelector('img'); if(calm) return; if(!img) return bump();
+  const a=img.getBoundingClientRect(), b=bagIcon.getBoundingClientRect(), c=img.cloneNode();
+  c.alt=''; c.style.cssText=`position:fixed;left:${a.left}px;top:${a.top}px;width:${a.width}px;height:${a.height}px;object-fit:cover;border-radius:4px;z-index:30;pointer-events:none`;
+  document.body.append(c);
+  const dx=b.left+b.width/2-a.left-a.width/2, dy=b.top+b.height/2-a.top-a.height/2;
+  c.animate([{transform:'none',opacity:.95},{transform:`translate(${dx*.55}px,${dy*.8}px) scale(.35)`,opacity:.9,borderRadius:'50%',offset:.6},{transform:`translate(${dx}px,${dy}px) scale(.05)`,opacity:.3,borderRadius:'50%'}],{duration:750,easing:'cubic-bezier(.45,.05,.3,1)'}).finished.finally(()=>{c.remove();bump()});
+}
+/* Opening video: phone and desktop versions, over the still image, which stays if video can't play */
+const icons={pause:'M7 5h3.5v14H7zM13.5 5H17v14h-3.5z',play:'M8 5l11 7-11 7z'};
+let film=null, held=false;
+const small=matchMedia('(max-width:900px)');
+function loadFilm(){
+  if(calm||navigator.connection?.saveData) return;
+  film?.remove(); const v=film=document.createElement('video');
+  v.muted=v.loop=v.playsInline=true; v.setAttribute('muted',''); v.setAttribute('playsinline',''); v.setAttribute('aria-hidden','true'); v.tabIndex=-1;
+  v.src=small.matches?'img/herom.mp4':'img/hero.mp4';
+  v.addEventListener('playing',()=>{v.classList.add('on');$('pause').hidden=false},{once:true});
+  $('media').append(v); if(!held) v.play().catch(()=>{});
+}
+$('pause').addEventListener('click',()=>{held=!held; held?film.pause():film.play().catch(()=>{}); $('pause').setAttribute('aria-label',held?'Play video':'Pause video'); $('pause').querySelector('path').setAttribute('d',held?icons.play:icons.pause)});
+small.addEventListener('change',loadFilm); loadFilm();
+const heroSeen=new IntersectionObserver(([x])=>{document.querySelector('.float').classList.toggle('off',x.isIntersecting); if(film&&!held) x.isIntersecting?film.play().catch(()=>{}):film.pause()},{threshold:.25});
+heroSeen.observe($('home'));
+list(); draw();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
