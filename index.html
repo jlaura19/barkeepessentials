@@ -86,7 +86,7 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
 .ways a{border-top:2px solid var(--gold);padding-top:16px;text-decoration:none}.ways a:hover h3{text-decoration:underline;text-underline-offset:4px}.ways p{color:var(--mute);margin-top:6px}
 .cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:clamp(48px,6vw,80px)}
 .cats button{position:relative;border:1px solid var(--line);padding:0;background:var(--char);color:var(--white);text-align:left;overflow:hidden;border-radius:3px}
-.cats button{display:flex;flex-direction:column}.cats span{flex:1}.cats img{width:100%;aspect-ratio:1;object-fit:cover;background:#fff;transition:transform .5s}.cats button:hover img{transform:scale(1.035)}
+.cats button{display:flex;flex-direction:column}.cats span{flex:1}.cats img{width:100%;aspect-ratio:1;object-fit:cover;background:#eeece8;transition:transform .5s}.cats button:hover img{transform:scale(1.035)}
 .cats span{display:block;padding:16px 18px 18px;font:500 20px/1.25 "Red Hat Display",system-ui,sans-serif}.cats small{display:block;font:400 15px/1.45 "Red Hat Text",system-ui,sans-serif;color:var(--soft);margin-top:4px}
 @media(max-width:900px){.about{grid-template-columns:1fr}.cats{grid-template-columns:repeat(6,minmax(0,1fr))}.cats button{grid-column:span 2}.cats button:nth-child(-n+2){grid-column:span 3}}
 @media(max-width:600px){.ways{grid-template-columns:1fr;gap:20px}.cats{gap:10px}.cats button,.cats button:nth-child(-n+2){grid-column:span 3}.cats button:last-child{grid-column:1/-1;flex-direction:row}.cats button:last-child img{width:50%}.cats button:last-child span{align-content:center}.cats span{padding:12px;font-size:17px}.cats small{font-size:14px}}
@@ -112,7 +112,7 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
 .feat .item:first-child .pic{flex:1}.feat .item:first-child .pic img{height:100%;aspect-ratio:auto;min-height:100%;object-fit:contain}
 .feat .item:first-child h3{font-size:26px}
 .item{display:flex;flex-direction:column}
-.pic{position:relative;border:1px solid var(--line);padding:0;background:#fff;border-radius:3px;overflow:hidden;display:block;width:100%}
+.pic{position:relative;border:1px solid var(--line);padding:0;background:#eeece8;border-radius:3px;overflow:hidden;display:block;width:100%}
 .pic img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .5s}.pic:hover img{transform:scale(1.03)}
 .item h3{margin-top:14px}.item p{color:var(--mute);font-size:15px;line-height:1.45;margin-top:4px}
 .buy{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:12px}
@@ -230,7 +230,7 @@ footer .wrap{align-items:center}.fb{display:flex;align-items:center;gap:24px}.fb
 dialog{border:0;padding:0;color:var(--char);background:var(--white)}dialog::backdrop{background:rgba(20,23,27,.62)}
 .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:50%;background:var(--white);font-size:24px;line-height:1;z-index:2}
 #prod{width:min(980px,calc(100vw - 28px));max-height:calc(100dvh - 28px);border-radius:4px;overflow:auto}
-#prodIn{display:grid;grid-template-columns:1fr 1fr}#prodIn>img{width:100%;height:100%;object-fit:contain;min-height:100%;border-right:1px solid var(--line)}
+#prodIn{display:grid;grid-template-columns:1fr 1fr}#prodIn>img{background:#eeece8;width:100%;height:100%;object-fit:contain;min-height:100%;border-right:1px solid var(--line)}
 #prodIn>div{padding:clamp(22px,4vw,44px);display:flex;flex-direction:column;gap:16px}#prodIn h2{font-size:clamp(25px,3vw,34px);padding-right:36px}
 .price{color:var(--mute)}.spec{margin:0;border-bottom:1px solid var(--line)}.spec div{display:grid;grid-template-columns:100px 1fr;gap:12px;border-top:1px solid var(--line);padding:9px 0;font-size:15px}.spec dt{color:var(--mute)}.spec dd{margin:0}
 @media(max-width:700px){#prodIn{grid-template-columns:1fr}#prodIn>img{aspect-ratio:1.15;min-height:0;border:0}}
@@ -425,6 +425,5 @@ heroSeen.observe($('home'));
 list(); draw();
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
